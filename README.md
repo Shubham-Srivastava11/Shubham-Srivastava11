@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @Shubham-Srivastava11
-- 👀 I’m interested in Web Development, Scripting, Web Scraping and whatever you give me a demand of.
-- 🌱 I’m currently learning Full stack technologies, starting with React.js
 - 📫 Mail me at ssrivastava2297@gmail.com and lets build up some new ideas to work upon.
 - Checkout https://iamsrivastava.netlify.app/
 
